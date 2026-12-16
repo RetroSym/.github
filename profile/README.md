@@ -1,4 +1,4 @@
-# RetroSym
+![RetroSym: native apps and tools for Symbian phones](https://raw.githubusercontent.com/RetroSym/.github/main/profile/banner.svg)
 
 Native apps and tools for old Nokia Symbian phones: the **N79** and **N82** (S60 3rd Edition) and the **Nokia 808 PureView** (Symbian Belle).
 
