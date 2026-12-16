@@ -2,7 +2,7 @@
 
 Native apps and tools for old Nokia Symbian phones: the **N79** and **N82** (S60 3rd Edition) and the **Nokia 808 PureView** (Symbian Belle).
 
-Everything here is built on Linux with an open toolchain and tested on real phones where the repo says so. Downloads, screenshots and install guides are on **[RetroArchive](https://manojanasuri16.github.io/RetroArchive/)**.
+Everything here is built on Linux with an open toolchain and tested on real phones where the repo says so. Downloads, screenshots and install guides are on **[RetroArchive](https://retrosym.github.io/RetroArchive/)**.
 
 ## Apps
 
@@ -35,7 +35,7 @@ Not every app has run on every phone listed. Each repo says what was tested and 
 
 ## Find things
 
-- **[RetroArchive](https://manojanasuri16.github.io/RetroArchive/)**: apps, games and SDKs for the N79, N82 and 808, with a filter by phone.
+- **[RetroArchive](https://retrosym.github.io/RetroArchive/)**: apps, games and SDKs for the N79, N82 and 808, with a filter by phone.
 
 ## Licence
 
