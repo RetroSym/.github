@@ -4,18 +4,6 @@ Native apps and tools for old Nokia Symbian phones: the **N79** and **N82** (S60
 
 Everything here is built on Linux with an open toolchain and tested on real phones where the repo says so. Downloads, screenshots and install guides are on **[RetroArchive](https://retrosym.github.io/RetroArchive/)**.
 
-## ⭐ SymbioLink: adb and scrcpy for Symbian
-
-Control your old Nokia from your computer: copy files, take screenshots, mirror the screen and use the keypad, over USB or Wi-Fi.
-
-<a href="https://retrosym.github.io/SymbioLink/demo.html"><img src="https://github.com/RetroSym/SymbioLink/raw/main/docs/media/demo-play.jpg" width="720" alt="Watch the SymbioLink demo video"></a>
-
-`pip install symbiolink`
-
-[Watch the demo](https://retrosym.github.io/SymbioLink/demo.html) · [GitHub](https://github.com/RetroSym/SymbioLink) · [PyPI](https://pypi.org/p/symbiolink)
-
-Works on S60 3rd Edition and Symbian^3 phones. Needs a hacked phone (Open4All).
-
 ## Apps
 
 | App | What it does | Phones |
@@ -29,6 +17,7 @@ Works on S60 3rd Edition and Symbian^3 phones. Needs a hacked phone (Open4All).
 | [RetroTorch](https://github.com/RetroSym/RetroTorch) | A torch for S60 3rd Edition phones (N79, N82): camera LED, screen and keypad light | N79, N82 |
 | [RetroTube](https://github.com/RetroSym/RetroTube) | Native YouTube client for the Nokia 808 PureView, laid out like the Android app | 808 |
 | [RetroYTM](https://github.com/RetroSym/RetroYTM) | Fast native music client for the Nokia 808: your phone music plus streaming | 808 |
+| [SymbioLink](https://github.com/RetroSym/SymbioLink) | adb and scrcpy for Symbian: files, screenshots, live mirror and keypad from your PC | N79, N82, 808 |
 
 Not every app has run on every phone listed. Each repo says what was tested and what was only run on a PC.
 
