@@ -36,7 +36,6 @@ Not every app has run on every phone listed. Each repo says what was tested and 
 ## Find things
 
 - **[RetroArchive](https://manojanasuri16.github.io/RetroArchive/)**: apps, games and SDKs for the N79, N82 and 808, with a filter by phone.
-- **RetroStore**: an app store you install on the phone, listed on RetroArchive.
 
 ## Licence
 
