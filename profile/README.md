@@ -15,7 +15,7 @@ Everything here is built on Linux with an open toolchain and tested on real phon
 | [RetroClock](https://github.com/RetroSym/RetroClock) | Clock app for the Nokia 808: alarms with your own sound, world clock, timers, stopwatch and bedtime | 808 |
 | [RetroSend](https://github.com/RetroSym/RetroSend) | LocalSend for old Nokia phones | N79, 808 |
 | [RetroSync](https://github.com/RetroSym/RetroSync) | Keep folders in sync between your Nokia and Android or a PC | N79, N82, 808 |
-| [RetroTele](https://github.com/RetroSym/RetroTele) | Telegram client for the N79 with voice and video calls | N79 |
+| [RetroTele](https://github.com/RetroSym/RetroTele) | Telegram client for S60v3 phones with voice and video calls | N79, N82 |
 | [RetroTorch](https://github.com/RetroSym/RetroTorch) | A torch for S60 3rd Edition phones (N79, N82): camera LED, screen and keypad light | N79, N82 |
 | [RetroTube](https://github.com/RetroSym/RetroTube) | Native YouTube client for the Nokia 808 PureView, laid out like the Android app | 808 |
 | [RetroYTM](https://github.com/RetroSym/RetroYTM) | Fast native music client for the Nokia 808: your phone music plus streaming | 808 |
