@@ -44,6 +44,7 @@ Not every app has run on every phone listed. Each repo says what was tested and 
 - [retrotls-s60](https://github.com/RetroSym/retrotls-s60): TLS 1.2 HTTPS for Symbian S60 3rd Edition and Python for S60 2.0
 - [belle-hswidget-gcce](https://github.com/RetroSym/belle-hswidget-gcce): Symbian Belle homescreen widgets from the S60 3rd FP2 SDK with GCCE 3.4.3
 - [gallery-core-cpp](https://github.com/RetroSym/gallery-core-cpp): Portable C++98 core of a photo and video gallery: EXIF, MP4 info, library, thumbnail cache, edit maths
+- [audio-decoders-cpp](https://github.com/RetroSym/audio-decoders-cpp): Portable C++98 audio decoders: FLAC, MP3, Ogg Vorbis, Opus, resampler
 
 ## Support
 
