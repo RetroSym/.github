@@ -15,6 +15,7 @@ Everything here is built on Linux with an open toolchain and tested on real phon
 | [RetroBuds](https://github.com/RetroSym/RetroBuds) | Galaxy Buds2 Pro control for old Nokia phones | N79, 808 |
 | [RetroCamKey](https://github.com/RetroSym/RetroCamKey) | Use the multimedia key as a camera key: tap to focus, hold to shoot (N79, N82) | N79, N82 |
 | [RetroClock](https://github.com/RetroSym/RetroClock) | Clock app for the Nokia 808: alarms with your own sound, world clock, timers, stopwatch and bedtime | 808 |
+| [RetroGallery](https://github.com/RetroSym/RetroGallery) | A fast dark photo and video gallery for the Nokia 808 PureView | 808 |
 | [RetroSend](https://github.com/RetroSym/RetroSend) | LocalSend for old Nokia phones | N79, 808 |
 | [RetroSync](https://github.com/RetroSym/RetroSync) | Keep folders in sync between your Nokia and Android or a PC | N79, N82, 808 |
 | [RetroTele](https://github.com/RetroSym/RetroTele) | Telegram client for S60v3 phones with voice calls and voice messages | N79, N82 |
