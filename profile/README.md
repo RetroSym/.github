@@ -37,7 +37,7 @@ Not every app has run on every phone listed. Each repo says what was tested and 
 - [mtproto-py22](https://github.com/RetroSym/mtproto-py22): Telegram MTProto 2.0 client library for Python 2.2 / PyS60
 - [opus-symbian-s60](https://github.com/RetroSym/opus-symbian-s60): Opus 1.3.1 fixed-point for Symbian S60 3rd Edition
 - [symbian-s60v3-media-notes](https://github.com/RetroSym/symbian-s60v3-media-notes): Camera, H.264 and VoIP audio findings for the Nokia N79
-- [pys60-toolbox](https://github.com/RetroSym/pys60-toolbox): PyS60 toolbox: memory-card install fix, Python 2.2 checkers and Python for S60 2.0 helpers
+- [pys60-toolbox](https://github.com/RetroSym/pys60-toolbox): PyS60 toolbox: memory-card install fix, Back on the right softkey, Python 2.2 checkers and Python for S60 2.0 helpers
 - [s60-http-relay](https://github.com/RetroSym/s60-http-relay): Plain-HTTP relay and Python 2.2 client for phones without modern HTTPS
 - [retrowa-relay](https://github.com/RetroSym/retrowa-relay): WhatsApp bridge for old phones: Node.js relay with a simple text-over-HTTP protocol
 - [rs1-sync-engine](https://github.com/RetroSym/rs1-sync-engine): RetroSync sync engines: portable C++ with QR scanner, Kotlin server, protocol spec
