@@ -21,7 +21,7 @@ Everything here is built on Linux with an open toolchain and tested on real phon
 | [RetroTele](https://github.com/RetroSym/RetroTele) | Telegram client for S60v3 phones with voice calls and voice messages | N79, N82 |
 | [RetroTorch](https://github.com/RetroSym/RetroTorch) | A torch for S60v3 phones: camera LED, screen and keypad light | N79, N82 |
 | [RetroTube](https://github.com/RetroSym/RetroTube) | Native YouTube client for the Nokia 808 PureView, drawn by its graphics chip | 808 |
-| [RetroYTM](https://github.com/RetroSym/RetroYTM) | Music client for the Nokia 808 with a smooth cover flow: your phone music, streaming and music videos | 808 |
+| [RetroYTM](https://github.com/RetroSym/RetroYTM) | Music client for the Nokia 808 with a smooth cover flow or a classic Symbian look: your phone music, streaming and music videos | 808 |
 
 Not every app has run on every phone listed. Each repo says what was tested and what was only run on a PC.
 
