@@ -49,6 +49,7 @@ Not every app has run on every phone listed. Each repo says what was tested and 
 - [audio-decoders-cpp](https://github.com/RetroSym/audio-decoders-cpp): Portable C++98 audio decoders: FLAC, MP3, Ogg Vorbis, Opus, resampler
 - [symbian3-toolchain-linux](https://github.com/RetroSym/symbian3-toolchain-linux): GCC 12.1 and the full C++17 standard library for Symbian^3 on modern Linux
 - [belle-gles2-ui](https://github.com/RetroSym/belle-gles2-ui): OpenGL ES 2.0 UI painter and cover flow demo for native Symbian Belle apps
+- [sticker-decoder-cpp](https://github.com/RetroSym/sticker-decoder-cpp): Telegram stickers (WebP, .tgs, .webm) to plain pictures, for Symbian^3 and PC
 
 ## Support
 
