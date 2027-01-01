@@ -21,6 +21,7 @@ Everything here is built on Linux with an open toolchain and tested on real phon
 | [RetroTele](https://github.com/RetroSym/RetroTele) | Telegram client for S60v3 phones with voice calls and voice messages | N79, N82 |
 | [RetroTorch](https://github.com/RetroSym/RetroTorch) | A torch for S60v3 phones: camera LED, screen and keypad light | N79, N82 |
 | [RetroTube](https://github.com/RetroSym/RetroTube) | Native YouTube client for the Nokia 808 PureView, drawn by its graphics chip | 808 |
+| [RetroTube-S60v3](https://github.com/RetroSym/RetroTube-S60v3) | YouTube for S60 3rd Edition phones with a keypad | N79, N82 |
 | [RetroYTM](https://github.com/RetroSym/RetroYTM) | Music client for the Nokia 808 with a smooth cover flow or a classic Symbian look: your phone music, streaming and music videos | 808 |
 
 Not every app has run on every phone listed. Each repo says what was tested and what was only run on a PC.
@@ -50,6 +51,7 @@ Not every app has run on every phone listed. Each repo says what was tested and 
 - [symbian3-toolchain-linux](https://github.com/RetroSym/symbian3-toolchain-linux): GCC 12.1 and the full C++17 standard library for Symbian^3 on modern Linux
 - [belle-gles2-ui](https://github.com/RetroSym/belle-gles2-ui): OpenGL ES 2.0 UI painter and cover flow demo for native Symbian Belle apps
 - [sticker-decoder-cpp](https://github.com/RetroSym/sticker-decoder-cpp): Telegram stickers (WebP, .tgs, .webm) to plain pictures, for Symbian^3 and PC
+- [h264-symbian-s60](https://github.com/RetroSym/h264-symbian-s60): Software H.264 decoder for Symbian S60 3rd Edition, with ARMv6 routines
 
 ## Support
 
